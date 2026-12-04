@@ -1,0 +1,105 @@
+SYNTAX
+⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮
+
+1. Domain Matching
+2. Path Matching
+3. Title Matching
+
+⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮
+
+[1]
+
+/^https?:\/\/[^\/?#]*[0-9]+[-.]?bet[^\/?#]*(?:[\/?#]|$)/i
+/^https?:\/\/[^\/?#]*bet[-.]?[0-9]+[^\/?#]*(?:[\/?#]|$)/i
+
+> [0-9]+bet
+Term Matches: 1bet, 22bet, 365bet, 777bet
+URL Matches: https://1bet.example, https://22bet.com, https://365bet.net, https://my777bet-site.example
+
+> bet[0-9]+
+Term Matches: bet1, bet22, bet365, bet777
+URL Matches: https://bet1.example, https://bet22.com, https://bet365.net, https://mybet777-site.example
+
+> [-.]?bet
+Term Matches: 22-bet, 22.bet, 365-bet, 365.bet
+URL Matches: https://22.bet.example,  https://365-bet.example.com
+
+> bet[-.]?
+Term Matches: bet-22, bet.22, bet-365, bet.365
+URL Matches: https://bet.22.example,  https://bet-365.example.com
+
+
+# /^https?:\/\/[^\/?#]*1xbet[^\/?#]*(?:[\/?#]|$)/i
+
+Term Matches: 1xbet
+URL Matches: https://1xbet.com, https://my1xbet.com
+
+# Template: //*https?:\/\/([/*\/]+\.)?(DOMAIN)\.(com|net|org)\/
+
+# Ex 1
+
+# *://*.365numerology.com/*
+# *://*.astrology-numerology.com/*
+# *://*.name-meanings.org/*
+# *://*.nameanalyzer.net/*
+
+# //*https?:\/\/([/*\/]+\.)?(365numerology|astrology-numerology|name-meanings|nameanalyzer)\.(com|net|org)\//
+
+# Ex 2 
+
+# *://*.numerology.com/*
+# *://*.numerologycentral.com/*
+# *://*.numerologydecoder.com/*
+# *://*.numerologysecrets.net/*
+# *://*.numerologysign.com/*
+# *://*.psychicnumerology.net/*
+# *://*.seventhlifepath.com/*
+# *://*.yournumerologychart.com/*
+
+# //*https?:\/\/([/*\/]+\.)?(numerology(central|decoder|secrets|sign)?|psychicnumerology|seventhlifepath|yournumerologychart)\.(com|net)\//
+
+# –––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––– 
+# 1 Keyword + Variations
+
+# /(^|[-_/])(████(bag|s|█████|y)?)([-_/]|$)/i
+
+# Matches: ████, cuntbag, cunts, cuntwhore, cunty
+# Use this syntax ONLY if the root word is 'unambiguous'
+
+# /(^|[-_/])(███(es|face|grab|hole))([-_/]|$)/i
+
+# Matches: 
+# asses, assface, assgrab, ███████ but does NOT match ███
+# Omits ? because the root word is ambiguous and may form part of other words, ex. assign
+
+# ––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––  
+# 1 Keyword w/t Multiple Characters & Variations
+
+# Basic
+# [-_/] = - _ / 
+
+# /(^|[-_/])(poop(s|ing|ed|er(s|z)?|[-_/]?(face|hole|head))?)([-_/]|$)/i
+
+# Matches: 
+# poop, poops, pooping, pooped, pooper, poopers, pooperz, poopface, poophole, poophead
+# poop-face, poop-head, poop-hole, poop_face, poop_head, poop_hole, poop/face, poop/head, poop/hole
+
+# Advanced
+# [-_/.+&=:~,;] = - _ / . + & = : ~ , ;
+
+/(^|[-_/.+&=:~,;])(poop(s|ing|ed|er(s|z)?|[-_/.+&=:~,;]?(face|hole|head))?)([-_/.+&=:~,;]|$)/i
+
+# Matches: 
+# Everything above, but with more characters in between
+
+Keyword Titles 
+
+Example 1 (line by line)
+
+/astrolog(y|er|ical)?/i
+/zodiac/i
+/horoscope/i
+
+Example 2 (single string)
+
+/(astro(loger|logical|logy|scope|theme)?|horoscope|tarot)/i
