@@ -1,1 +1,133 @@
+# Title: Ci0x's Browsers
+# Info: Blocks & Hides Select Browsers
+# https://codeberg.org/Ci0x/Sieve/src/branch/main/Ci0x-Browsers.txt
+# https://codeberg.org/Ci0x/Sieve/raw/branch/main/Ci0x-Browsers.txt
+# ⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮
+# .................................................................................................................
+# [A]
 
+arc.net
+avantbrowser.com
+avast.com/secure-browser
+avg.com/en-ww/secure-browser
+
+# .................................................................................................................
+# [B]
+
+beakerbrowser.com
+boltbrowser.app
+browser.qq.com
+browser.yandex.com
+
+# .................................................................................................................
+# [C]
+
+chameleonbrowser.com
+chromium.org
+citrio.com
+comet.perplexity.ai
+diabrowser.com
+dolphin-browser-app.com
+dolphin.com
+dolphinbrowserfree.com
+duckduckgo.com/app
+epicbrowser.com
+falkon.org
+flashpeak.com
+floorp.app
+fluidbrowser.com
+getdot.js.org
+ghostery.com/private-browser
+google.com/chrome/beta
+google.com/chrome/canary
+google.com/chrome/dev 
+google.com/chrome
+icab.de
+ilvruan.com
+
+# .................................................................................................................
+# [I]
+
+iridiumbrowser.de
+
+# .................................................................................................................
+# [K]
+
+## K
+kingpinbrowser.com
+kmeleonbrowser.org
+
+# .................................................................................................................
+# [L]
+
+librewolf.net
+lunascape.org
+lunascape.tv
+
+# .................................................................................................................
+# [M]
+
+maxthon.com
+microsoft.com/edge
+microsoft.com/en-us/edge
+morequick.com
+
+# .................................................................................................................
+# [O]
+
+omnigroup.com/more
+opera.com
+
+# .................................................................................................................
+# [P]
+
+palemoon.org
+polaritybrowser.netlify.app
+puffin.com
+
+# .................................................................................................................
+# [R]
+
+runecats.com
+
+# .................................................................................................................
+# [S]
+
+salamweb.com
+seamonkey-project.org
+secure-browser.com
+seznam.cz
+slimbrowser.net
+slimjet.com
+soliton.co.jp
+srware.net
+
+# .................................................................................................................
+# [T]
+
+torchbrowser.com
+torproject.org
+
+# .................................................................................................................
+# [U]
+
+ucweb.com
+ungoogled-software.github.io/ungoogled-chromium
+
+# .................................................................................................................
+# [V]
+
+vivaldi.com
+
+# .................................................................................................................
+# [W]
+
+waterfox.net
+webkit.org
+whale.naver.com
+wwwdotbrowser.webs.com
+
+# .................................................................................................................
+# [Y]
+
+yandex.com/browser
