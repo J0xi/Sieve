@@ -1,4 +1,4 @@
-# Title: Ci0x's Allowlist
+# Title: J0xi's Allowlist
 # Info: Highlighted Domain & Subdomain Exceptions
 # https://codeberg.org/Ci0x/Sieve/src/branch/main/Ci0x-aList.txt
 # https://codeberg.org/Ci0x/Sieve/raw/branch/main/Ci0x-aList.txt
