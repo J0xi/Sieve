@@ -1,3 +1,4 @@
 britannica.com
 gettyimages.com
+imdb.com
 wikipedia.org
